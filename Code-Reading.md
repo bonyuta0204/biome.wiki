@@ -3,3 +3,4 @@
 - it calls `traversal` in `biome_fs` crates. ([document](https://docs.rs/biome_fs/latest/biome_fs/trait.FileSystem.html#tymethod.traversal))
 - When called from cli, `biome_fs::OsFileSystem` is used. the `traversal` method is documented [here](https://docs.rs/biome_fs/latest/biome_fs/struct.OsFileSystem.html)
 - the `traversal` method uses `rayon` crates for multi-threading.
+- `spawn` in `biome_fs::OsFileSystem` handles each path. https://github.com/biomejs/biome/blob/01ada2e0a543392cb70c71ecd10b0aa94091b6a3/crates/biome_fs/src/fs/os.rs#L122

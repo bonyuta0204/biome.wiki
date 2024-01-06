@@ -11,3 +11,4 @@
 
 ## NOTE
 - biome uses [`tracing`](https://docs.rs/tracing/latest/tracing/) crate for logging. 
+- You can set `--log-level=debug|info|warn|error` to run biome with specified log level.

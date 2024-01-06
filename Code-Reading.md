@@ -4,4 +4,4 @@
 - When called from cli, `biome_fs::OsFileSystem` is used. the `traversal` method is documented [here](https://docs.rs/biome_fs/latest/biome_fs/struct.OsFileSystem.html)
 - the `traversal` method uses `rayon` crates for multi-threading.
 - [`spawn`](https://github.com/biomejs/biome/blob/01ada2e0a543392cb70c71ecd10b0aa94091b6a3/crates/biome_fs/src/fs/os.rs#L122) in `biome_fs::OsFileSystem` handles each path. 
-- in the spawn method, [`handle_file`](https://docs.rs/biome_fs/latest/biome_fs/trait.TraversalContext.html#tymethod.handle_file) method for `TraversalContext` is called. 
+- in the spawn method, [`handle_file`](https://github.com/biomejs/biome/blob/a42f20257cc9fb15bc121975036d89ea838c7d00/crates/biome_cli/src/execute/traverse.rs#L630) method for `TraversalOption` is called. 

@@ -9,5 +9,5 @@ just new-lintrule crates/biome_js_analyze/src/semantic_analyzers/nursery noUsele
 
 ## run test
 ```
-just test-lintrule
+just test-lintrule noUselessEscape
 ```
